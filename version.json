@@ -1,6 +1,6 @@
 {
-  "versionCode": 72,
-  "versionName": "1.9.22",
-  "notes": "1. 底部玻璃标签栏改用 AGSL 折射着色器：按圆角矩形边缘法线做真实折射，边缘带色散亮弧，接近 MIUI / iOS 26 的液态玻璃\n2. 长按提起后完全跟随手指拖动，松手吸附到最近的格子\n3. Android 13 以下自动降级为原有模糊方案，不影响使用",
-  "url": "https://gitee.com/casual-wear/bingdao/raw/master/%E5%86%B0%E5%B2%9B-v1.9.22.apk"
+  "versionCode": 75,
+  "versionName": "1.9.25",
+  "notes": "1. 作者抖音入口改为直达主页：点击直接进入抖音 App 的主页，不再走搜索；抖音号更新为 51255705701\n2. 修复左右横拉卡顿、不跟手：悬浮窗整体跟手拖动，松手未过半自动回弹，过阈值才切歌 / 清消息\n3. 修复有下载任务时，长按打开快捷应用面板被下载进度条顶掉的问题\n4. 底部玻璃标签栏与通知封面加载性能优化，绘制更省电、拖动更顺",
+  "url": "https://gitee.com/casual-wear/bingdao/raw/master/%E5%86%B0%E5%B2%9B-v1.9.25.apk"
 }
